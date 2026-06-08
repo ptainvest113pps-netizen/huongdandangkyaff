@@ -1,0 +1,6 @@
+{
+  "name": "AI Affiliate Masterclass",
+  "description": "CHƯƠNG TRÌNH ĐÀO TẠO AFFILIATE AI - Hướng dẫn xây dựng hệ thống kiếm tiền tự động bền vững từ Facebook, TikTok và Shopee bằng AI đột phá.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
